@@ -13,7 +13,7 @@ Hi, I'm Varshith Reddy 👋<br><br>1. 🎓 I'm a B.Tech CSE (AI & ML) student.<b
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=duvvuruvarshithreddy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=duvvuruvarshithreddy&theme=darcula&no-frame=false&no-bg=true&margin-w=4)
+![](https://gitshine.com/trophy?username=duvvuruvarshithreddy&theme=darcula&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
