@@ -22,6 +22,6 @@ Hi, I'm Varshith Reddy 👋<br><br>1. 🎓 I'm a B.Tech CSE (AI & ML) student.<b
 ![](https://github-contributor-stats.vercel.app/api?username=duvvuruvarshithreddy&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=duvvuruvarshithreddy&icon=9&color=2)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=duvvuruvarshithreddy&style=flat&color=blue)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
