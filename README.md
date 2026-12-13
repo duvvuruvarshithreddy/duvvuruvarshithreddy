@@ -17,9 +17,6 @@ Hi, I'm Varshith Reddy 👋<br><br>1. 🎓 I'm a B.Tech CSE (AI & ML) student.<b
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=duvvuruvarshithreddy&limit=5&theme=tokyonight)
-
 ---
 ![](https://komarev.com/ghpvc/?username=duvvuruvarshithreddy&style=flat&color=blue)
 
