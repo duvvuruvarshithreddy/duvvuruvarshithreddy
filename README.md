@@ -41,5 +41,12 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=duvvuruvarshithreddy&layout=compact&theme=tokyonight)
 
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=duvvuruvarshithreddy&theme=tokyonight&no-frame=true)
+
 ---
+
+![](https://komarev.com/ghpvc/?username=duvvuruvarshithreddy&style=flat&color=blue)
+
 ⭐ Thanks for visiting my profile!
