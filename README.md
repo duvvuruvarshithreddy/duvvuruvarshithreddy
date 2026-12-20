@@ -43,7 +43,7 @@
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=duvvuruvarshithreddy&theme=tokyonight&no-frame=true)
+![GitHub Trophies](https://gitshine.com/trophy?username=duvvuruvarshithreddy&theme=tokyonight&no-frame=true)
 
 ---
 
